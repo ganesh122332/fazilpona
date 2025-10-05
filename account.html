@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Account</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="account-container">
+
+        <div class="account-card">
+
+            <!-- Profile Header -->
+            <div class="profile-header">
+                <div class="avatar" id="avatar"></div>
+                <div class="profile-info">
+                    <h2 id="name2">ganesh kaity</h2>
+                    <p id="alias2">@iambuddha</p>
+                </div>
+
+            </div>
+
+            <b>
+                <div id="bio2">
+
+                </div>
+            </b>
+            <!-- Account Details -->
+            <div class="details">
+                <div class="detail-row">
+                    <span>Email :</span>
+                    <div class="detail-value">
+                        <span id="email2">testmailnulll.com</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="check-icon" viewBox="0 0 24 24" fill="none"
+                            stroke="green" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 6L9 17l-5-5" />
+                        </svg>
+
+                    </div>
+                </div>
+
+                <div class="detail-row">
+                    <span>Date of Birth :</span>
+                    <div class="detail-value">
+                        <span id="dob2">nothing</span>
+
+                    </div>
+                </div>
+
+                <div class="detail-row">
+                    <span>First Login :</span>
+                    <div class="detail-value">
+                        <span id="first-login2">null</span>
+
+                    </div>
+                </div>
+
+                <div class="detail-row">
+                    <span>UID :</span>
+                    <div class="detail-value">
+                        <span id="uid2">nan</span>
+
+                    </div>
+                </div>
+
+                <div class="detail-row">
+                    <span>Mobile:</span>
+                    <div class="detail-value">
+                        <span id="mobile2">Not Linked</span>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Buttons -->
+            <div class="buttons">
+                <button class="reset-btn" id="reset-pass">Forgot Password</button>
+                <button class="logout-btn" id="logoutBtn2">Logout</button>
+            </div>
+        </div>
+        <div id="navigations">
+        <div id="edit-btn2">
+            <svg xmlns="http://www.w3.org/2000/svg" class="edit-icon" viewBox="0 0 24 24" fill="none" stroke="#666"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20h9" />
+                <path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4 12.5-12.5z" />
+            </svg><b>Edit Details</b>
+        </div>
+        <div id="edit-btn3" onclick="window.location.href='index.html'">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" class="edit-icon">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M3 9.75L12 3l9 6.75V21a1.5 1.5 0 01-1.5 1.5h-15A1.5 1.5 0 013 21V9.75z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 22V12h6v10" />
+            </svg>
+            <b>Home Page</b>
+        </div>
+        </div>
+    </div>
+
+    <script type="module" src="account.js"></script>
+</body>
+
+</html>
